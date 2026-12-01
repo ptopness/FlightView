@@ -1,7 +1,7 @@
 # FlightView — Project Memory
 
 ## Repository
-- **GitHub:** https://github.com/topness-msft/FlightView
+- **GitHub:** https://github.com/ptopness/FlightView
 - **Branch:** main
 
 ## What It Is
