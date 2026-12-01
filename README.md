@@ -32,7 +32,7 @@ Real-time overhead flight tracker for Raspberry Pi touchscreen kiosks. Detects a
 
 ```bash
 # Clone
-git clone https://github.com/topness-msft/FlightView.git
+git clone https://github.com/ptopness/FlightView.git
 cd FlightView
 
 # Install dependencies
